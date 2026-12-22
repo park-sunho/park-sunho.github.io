@@ -53,3 +53,4 @@ using the <a href='https://iris-project.org/'>Iris</a>-based <a href='https://gi
 <h2><a id="service">Academic Service</a></h2>
 
 - Student volunteer co-chair: <a href='https://pldi25.sigplan.org'>PLDI'25</a>, <a href='https://pldi26.sigplan.org'>PLDI'26</a>
+- Student volunteer: <a href='https://popl27.sigplan.org'>POPL'27</a>
